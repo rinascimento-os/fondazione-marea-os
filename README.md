@@ -23,7 +23,7 @@ Piattaforma interna di amministrazione per [Fondazione Marea](https://fondazione
 
 ### Prerequisiti
 
-- Node.js (v18+)
+- Node.js 20.19+ o 22.12+
 - Un progetto Supabase
 
 ### Installazione
@@ -31,15 +31,16 @@ Piattaforma interna di amministrazione per [Fondazione Marea](https://fondazione
 ```bash
 git clone https://github.com/rinascimento-os/fondazione-marea-os.git
 cd fondazione-marea-os
-npm install
+npm ci
 ```
 
-Crea un file `.env`:
+Crea il file `.env` dal modello e inserisci i valori del progetto Supabase:
 
+```bash
+cp .env.example .env
 ```
-VITE_SUPABASE_URL=url_del_tuo_progetto_supabase
-VITE_SUPABASE_ANON_KEY=la_tua_anon_key_supabase
-```
+
+Lo schema del database è in [`sql_queries/supabase-schema.sql`](sql_queries/supabase-schema.sql).
 
 ### Sviluppo
 
