@@ -47,7 +47,7 @@ function animateCounter(element, target, duration = 2000, prefix = '', suffix = 
 // ── Data fetching ──────────────────────────────────────────────────
 // Public page: never queries the database directly. Reads a pre-aggregated
 // JSON snapshot produced daily by the `showcase-snapshot` Netlify function
-// (and on-demand by the admin "Aggiorna" button) and uploaded to a public
+// (and on-demand by `showcase-refresh`, the admin "Aggiorna" button) and uploaded to a public
 // Supabase Storage bucket. See netlify/functions/showcase-snapshot.js.
 const SHOWCASE_STATS_URL =
   `${import.meta.env.VITE_SUPABASE_URL}/storage/v1/object/public/showcase/stats.json`

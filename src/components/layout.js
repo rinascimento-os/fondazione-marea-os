@@ -221,7 +221,7 @@ export function initLayoutListeners() {
       try {
         const { data: { session } } = await supabase.auth.getSession()
         if (!session) throw new Error('Sessione scaduta')
-        const res = await fetch('/.netlify/functions/showcase-snapshot', {
+        const res = await fetch('/.netlify/functions/showcase-refresh', {
           method: 'POST',
           headers: { Authorization: `Bearer ${session.access_token}` },
         })
